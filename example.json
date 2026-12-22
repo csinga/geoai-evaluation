@@ -1,0 +1,58 @@
+{
+  "grid": {
+    "cell_m": 100,
+    "crs": "EPSG:5070",
+    "zoning": [
+      [
+        "residential",
+        "residential",
+        "park"
+      ],
+      [
+        "industrial",
+        null,
+        "park"
+      ],
+      [
+        "industrial",
+        "residential",
+        "park"
+      ]
+    ],
+    "fire": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        null
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "submission": {
+    "crs": "EPSG:5070",
+    "area_ha": {
+      "residential": 3,
+      "park": 2,
+      "industrial": 2
+    },
+    "exposed_ha": {
+      "residential": 1,
+      "industrial": 2,
+      "park": 2
+    },
+    "layout": [
+      "title",
+      "legend",
+      "scale"
+    ]
+  }
+}

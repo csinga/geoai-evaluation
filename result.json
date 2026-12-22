@@ -1,0 +1,26 @@
+{
+  "reference": {
+    "crs": "EPSG:5070",
+    "area_ha": {
+      "residential": 3.0,
+      "park": 2.0,
+      "industrial": 2.0
+    },
+    "exposed_ha": {
+      "residential": 1.0,
+      "park": 1.0,
+      "industrial": 2.0
+    }
+  },
+  "checks": {
+    "crs": true,
+    "area_ha": true,
+    "exposed_ha": false,
+    "map_elements": false
+  },
+  "score": 50,
+  "needs_review": [
+    "exposed_ha",
+    "map_elements"
+  ]
+}
